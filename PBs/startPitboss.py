@@ -40,8 +40,8 @@ import time
 
 # Path to Civ4:BTS folder (without executable name)
 # CIV4BTS_PATH = "$HOME/Civ4/Beyond the Sword"
-CIV4BTS_PATH = r"C:\Program Files (x86)\2K Games\Firaxis Games\\"\
-    r"Sid Meiers Civilization 4 Complete\Beyond the Sword"
+CIV4BTS_PATH = os.getenv("CIV4BTS_PATH", r"C:\Program Files (x86)\2K Games\Firaxis Games\\"\
+    r"Sid Meiers Civilization 4 Complete\Beyond the Sword")
 
 # Folder which will be used as container for all ALTROOT directories.
 # It should contains the configuration seed folder (seed)
